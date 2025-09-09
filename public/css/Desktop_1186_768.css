@@ -1,0 +1,4972 @@
+:root {
+	--web-view-ids: mobile_375_667,Desktop_1186768;
+	--web-view-name: Desktop 1186*768;
+	--web-view-id: Desktop_1186768;
+	--web-scale-to-fit: true;
+	--web-scale-to-fit-type: width;
+	--web-enable-scale-up: true;
+	--web-scale-on-resize: true;
+	--web-show-scale-controls: false;
+	--web-scale-on-double-click: false;
+	--web-center-horizontally: true;
+	--web-center-vertically: true;
+	--web-actual-size-on-double-click: false;
+	--web-navigate-on-keypress: false;
+	--web-refresh-for-changes: false;
+	--web-add-image-compare: false;
+	--web-show-by-media-query: false;
+	--web-application: true;
+	--web-show-navigation-controls: false;
+	--web-enable-deep-linking: true;
+	--web-is-overlay: false;
+}
+#mobile_375_667,
+#Desktop_1186768 {
+	display: none;
+}
+@media (min-width: 0px) and (max-width: 765px) {
+	.mediaViewInfo {
+		--web-view-name: mobile 375 *667;
+		--web-view-id: mobile_375_667;
+		--web-scale-to-fit: true;
+		--web-scale-to-fit-type: width;
+		--web-enable-scale-up: true;
+		--web-scale-on-resize: true;
+		--web-center-horizontally: true;
+		--web-center-vertically: true;
+		--web-application: true;
+		--web-enable-deep-linking: true;
+	}
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		border: none;
+	}
+	#mobile_375_667 {
+		position: absolute;
+		display: block;
+		width: 375px;
+		height: 928px;
+		background-color: rgba(255,255,255,1);
+		overflow: hidden;
+		--web-view-name: mobile 375 *667;
+		--web-view-id: mobile_375_667;
+		--web-scale-to-fit: true;
+		--web-scale-to-fit-type: width;
+		--web-enable-scale-up: true;
+		--web-scale-on-resize: true;
+		--web-center-horizontally: true;
+		--web-center-vertically: true;
+		--web-application: true;
+		--web-enable-deep-linking: true;
+	}
+	#Diagram_Mobile {
+		position: absolute;
+		width: 299.384px;
+		height: 680.573px;
+		left: 34px;
+		top: 115.093px;
+		overflow: visible;
+	}
+	#Mobile_Arrow_Set {
+		position: absolute;
+		width: 261.096px;
+		height: 647.489px;
+		left: 0px;
+		top: 27.619px;
+		overflow: visible;
+	}
+	#Arrow {
+		position: absolute;
+		width: 8.11px;
+		height: 23.604px;
+		left: 82.168px;
+		top: 45.097px;
+		overflow: visible;
+	}
+	#Line_7 {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7 {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 21.899px;
+		left: 4.199px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1 {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1 {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,20.497) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_m {
+		position: absolute;
+		width: 8.11px;
+		height: 23.604px;
+		left: 232.171px;
+		top: 45.097px;
+		overflow: visible;
+	}
+	#Line_7_n {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_n {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 21.899px;
+		left: 4.042px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_o {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_o {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,20.497) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_p {
+		position: absolute;
+		width: 8.11px;
+		height: 36.536px;
+		left: 121.959px;
+		top: 96.688px;
+		overflow: visible;
+	}
+	#Line_7_q {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_q {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 35.329px;
+		left: 4.03px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_r {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_r {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 2.762px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,33.7737) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_s {
+		position: absolute;
+		width: 8.11px;
+		height: 35.482px;
+		left: 121.959px;
+		top: 153.972px;
+		overflow: visible;
+	}
+	#Line_7_t {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_t {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 34.275px;
+		left: 4.03px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_u {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_u {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 2.762px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,32.7204) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_v {
+		position: absolute;
+		width: 8.11px;
+		height: 36.336px;
+		left: 231.691px;
+		top: 95.888px;
+		overflow: visible;
+	}
+	#Line_7_w {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_w {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 35.093px;
+		left: 4.396px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_x {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_x {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,33.2285) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_y {
+		position: absolute;
+		width: 8.11px;
+		height: 36.55px;
+		left: 232.471px;
+		top: 153.654px;
+		overflow: visible;
+	}
+	#Line_7_z {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_z {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 34.317px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,33.4429) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_ {
+		position: absolute;
+		width: 8.11px;
+		height: 41.195px;
+		left: 190.852px;
+		top: 217.593px;
+		overflow: visible;
+	}
+	#Line_7_ {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 39.953px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ba {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ba {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,38.0882) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_ba {
+		position: absolute;
+		width: 8.11px;
+		height: 18.195px;
+		left: 125.252px;
+		top: 212.593px;
+		overflow: visible;
+	}
+	#Line_7_ba {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ba {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 16.953px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bb {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bb {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,15.0882) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bb {
+		position: absolute;
+		width: 8.11px;
+		height: 41.538px;
+		left: 190.852px;
+		top: 279.288px;
+		overflow: visible;
+	}
+	#Line_7_bb {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bb {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 40.295px;
+		left: 3.98px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bc {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bc {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,38.4304) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_bc {
+		position: absolute;
+		width: 8.11px;
+		height: 53.856px;
+		left: 42.94px;
+		top: 347.977px;
+		overflow: visible;
+	}
+	#Line_7_bc {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bc {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 52.614px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bd {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bd {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,50.7493) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bd {
+		position: absolute;
+		width: 8.11px;
+		height: 16.916px;
+		left: 43.244px;
+		top: 425.958px;
+		overflow: visible;
+	}
+	#Line_7_be {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_be {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 15.674px;
+		left: 3.98px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bf {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bf {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,13.8093) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_bg {
+		position: absolute;
+		width: 8.11px;
+		height: 17.78px;
+		left: 46.28px;
+		top: 547.141px;
+		overflow: visible;
+	}
+	#Line_7_bh {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bh {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 16.537px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bi {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bi {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,14.6724) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bj {
+		position: absolute;
+		width: 8.11px;
+		height: 31.761px;
+		left: 121.197px;
+		top: 410.103px;
+		overflow: visible;
+	}
+	#Line_7_bk {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bk {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 30.519px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bl {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bl {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,28.6544) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bm {
+		position: absolute;
+		width: 8.11px;
+		height: 52.821px;
+		left: 198.852px;
+		top: 390.106px;
+		overflow: visible;
+	}
+	#Line_7_bn {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bn {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 51.578px;
+		left: 4px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bo {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bo {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,49.7136) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_bp {
+		position: absolute;
+		width: 8.11px;
+		height: 53.166px;
+		left: 45.862px;
+		top: 470.188px;
+		overflow: visible;
+	}
+	#Line_7_bq {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bq {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 51.923px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_br {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_br {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,50.0589) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bs {
+		position: absolute;
+		width: 8.11px;
+		height: 34.869px;
+		left: 121.542px;
+		top: 470.1px;
+		overflow: visible;
+	}
+	#Line_7_bt {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bt {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 33.626px;
+		left: 4.396px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bu {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bu {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,31.7615) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_bv {
+		position: absolute;
+		width: 8.11px;
+		height: 34.869px;
+		left: 121.841px;
+		top: 529.706px;
+		overflow: visible;
+	}
+	#Line_7_bw {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bw {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 34.626px;
+		left: 3.98px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_bx {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_bx {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,31.7615) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 1px;
+	}
+	#Arrow_by {
+		position: absolute;
+		width: 8.11px;
+		height: 34.869px;
+		left: 121.841px;
+		top: 592.884px;
+		overflow: visible;
+	}
+	#Line_7_bz {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_bz {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 33.626px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_b {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_b {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,31.7615) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 1px;
+	}
+	#Arrow_b {
+		position: absolute;
+		width: 5.845px;
+		height: 52.821px;
+		left: 199.282px;
+		top: 512.445px;
+		overflow: visible;
+	}
+	#Line_7_b {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_b {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 51.578px;
+		left: 4.2px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ca {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ca {
+		overflow: visible;
+		position: absolute;
+		width: 10.845px;
+		height: 4.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,49.7136) rotate(180deg);
+		transform-origin: center;
+		left: -1.7px;
+		top: -1px;
+	}
+	#Arrow_ca {
+		position: absolute;
+		width: 8.11px;
+		height: 38.321px;
+		left: 121.197px;
+		top: 348.21px;
+		overflow: visible;
+	}
+	#Line_7_ca {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ca {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 37.078px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cb {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cb {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,35.2138) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_cb {
+		position: absolute;
+		width: 8.11px;
+		height: 17.607px;
+		left: 198.852px;
+		top: 348.26px;
+		overflow: visible;
+	}
+	#Line_7_cb {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_cb {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 16.192px;
+		left: 3.98px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cc {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cc {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,14.4998) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_cc {
+		position: absolute;
+		width: 8.11px;
+		height: 14.537px;
+		left: 252.986px;
+		top: 306.288px;
+		overflow: visible;
+	}
+	#Line_7_cc {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_cc {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 13.122px;
+		left: 3.98px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cd {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cd {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,11.4304) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_cd {
+		position: absolute;
+		width: 8.11px;
+		height: 71.107px;
+		left: 252.986px;
+		top: 216.181px;
+		overflow: visible;
+	}
+	#Line_7_ce {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ce {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 69.692px;
+		left: 4.396px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cf {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cf {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,67.9998) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_cg {
+		position: absolute;
+		width: 8.11px;
+		height: 17.607px;
+		left: 198.982px;
+		top: 470.156px;
+		overflow: visible;
+	}
+	#Line_7_ch {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ch {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 16.192px;
+		left: 4.396px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ci {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ci {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,14.4998) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_cj {
+		position: absolute;
+		width: 8.11px;
+		height: 142.927px;
+		left: 43.566px;
+		top: 177.899px;
+		overflow: visible;
+	}
+	#Line_7_ck {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ck {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 141.684px;
+		left: 3.98px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cl {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cl {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,139.8196) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_dash {
+		position: absolute;
+		width: 72.909px;
+		height: 235.767px;
+		left: 0px;
+		top: 411.722px;
+		overflow: visible;
+	}
+	#Line_7_cn {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 15px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_cn {
+		overflow: visible;
+		position: absolute;
+		width: 15px;
+		height: 3.437px;
+		left: 6.515px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Path_12 {
+		fill: rgba(112,112,112,1);
+	}
+	.Path_12 {
+		overflow: visible;
+		position: absolute;
+		width: 6.291px;
+		height: 1px;
+		transform: translate(0px, 43px) matrix(1,0,0,1,2.4268,1.5721) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Path_13 {
+		fill: rgba(0,0,0,0);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 75px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Path_13 {
+		overflow: visible;
+		position: absolute;
+		width: 75px;
+		height: 3.437px;
+		left: 36.281px;
+		top: 229.216px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Path_14 {
+		fill: rgba(0,0,0,0);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-dasharray: 5 3;
+		stroke-dashoffset: 0;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Path_14 {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 229.362px;
+		left: 0px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_2 {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_2 {
+		overflow: visible;
+		position: absolute;
+		width: 9.667px;
+		height: 4.805px;
+		transform: translate(0px, 43px) matrix(1,0,0,1,65.6735,185.5314) rotate(90deg);
+		transform-origin: center;
+		left: 2px;
+		top: 0.2px;
+	}
+	#Arrow_cs {
+		position: absolute;
+		width: 8.107px;
+		height: 17.147px;
+		left: 153.27px;
+		top: 0px;
+		overflow: visible;
+	}
+	#Line_7_ct {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ct {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 15.812px;
+		left: 3.961px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cu {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cu {
+		overflow: visible;
+		position: absolute;
+		width: 8.107px;
+		height: 2.762px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,14.3849) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_cv {
+		position: absolute;
+		width: 8.11px;
+		height: 60.795px;
+		left: 43.788px;
+		top: 95.488px;
+		overflow: visible;
+	}
+	#Line_7_cw {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_cw {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 59.361px;
+		left: 4.199px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_cx {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cx {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 2.762px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,58.0333) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 1px;
+	}
+	#Arrow_cy {
+		position: absolute;
+		width: 30.361px;
+		height: 22.707px;
+		left: 127.5px;
+		top: 250.788px;
+		overflow: visible;
+	}
+	#Polygon_1_cz {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_cz {
+		overflow: visible;
+		position: absolute;
+		width: 8.11px;
+		height: 3.107px;
+		transform: translate(-2.248px, 0.947px) matrix(1,0,0,1,27,16.152) rotate(90deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0.9px;
+	}
+	#Line_7_c {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 3px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-dasharray: 2;
+		stroke-dashoffset: 0;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_c {
+		overflow: visible;
+		position: absolute;
+		width: 3px;
+		height: 20px;
+		left: 0.995px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Path_15 {
+		fill: rgba(0,0,0,0);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 30px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Path_15 {
+		overflow: visible;
+		position: absolute;
+		width: 29px;
+		height: 3.437px;
+		left: 13px;
+		top: 17.99px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Mobile_Doctoral_degree_ {
+		position: absolute;
+		width: 106.246px;
+		height: 25.202px;
+		left: 72.281px;
+		top: 655.371px;
+		overflow: visible;
+	}
+	#Mobile_Doctaral_degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Doctaral_degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 70.051px;
+		height: 23.095px;
+		left: 2px;
+		top: 1px;
+		width: 100px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Doctaral_degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Mobile_Higher_Education_instit {
+		position: absolute;
+		width: 226.686px;
+		height: 27.964px;
+		left: 11.121px;
+		top: 592.539px;
+		overflow: visible;
+	}
+	#Mobile_Higher_Education_instit_c {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Higher_Education_instit_c {
+		position: absolute;
+		overflow: visible;
+		width: 226.686px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions {
+		left: 60.061px;
+		top: 8.553px;
+		position: absolute;
+		overflow: visible;
+		width: 99px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Masters_Degree {
+		position: absolute;
+		width: 70.97px;
+		height: 25.202px;
+		left: 11.748px;
+		top: 550.42px;
+		overflow: visible;
+	}
+	#Mobile_Masters_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Masters_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 70.051px;
+		height: 23.095px;
+		left: 0px;
+		top: 1.2px;
+		width: 75px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Masters_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Postgraduate_Diploma {
+		position: absolute;
+		width: 70.97px;
+		height: 25.202px;
+		left: 92.11px;
+		top: 532.618px;
+		overflow: visible;
+	}
+	#Mobile_Postgraduate_Diploma_bu {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Postgraduate_Diploma_bu {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 70.051px;
+		height: 23.095px;
+		left: 0px;
+		top: 0px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Postgraduate_Diploma_bu:hover {background-color: rgba(255, 122, 5, 1)}
+	#Mobile_Postgraduate_Certificat {
+		position: absolute;
+		width: 70.97px;
+		height: 25.202px;
+		left: 166.42px;
+		top: 515.426px;
+		overflow: visible;
+	}
+	#Mobile_Postgraduate_Certificat_df {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Postgraduate_Certificat_c {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 70.051px;
+		height: 23.095px;
+		left: 0px;
+		top: 0px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Postgraduate_Certificat_c:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Higher_Education_instit_dh {
+		position: absolute;
+		width: 226.686px;
+		height: 27.964px;
+		left: 11.748px;
+		top: 470.03px;
+		overflow: visible;
+	}
+	#Mobile_Higher_Education_instit_di {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Higher_Education_instit_di {
+		position: absolute;
+		overflow: visible;
+		width: 226.686px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions_dj {
+		left: 60.074px;
+		top: 8.275px;
+		position: absolute;
+		overflow: visible;
+		width: 99px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Honours_bachelor_Degree {
+		position: absolute;
+		width: 73.273px;
+		height: 24.166px;
+		left: 11.748px;
+		top: 429.467px;
+		overflow: visible;
+	}
+	#HMobile_onours_bachelor_Degree {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.HMobile_onours_bachelor_Degree {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 70.051px;
+		height: 23.095px;
+		left: 0px;
+		top: 0px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.HMobile_onours_bachelor_Degree:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Bachelor_Degree {
+		position: absolute;
+		width: 69.717px;
+		height: 24.166px;
+		left: 170.504px;
+		top: 392.994px;
+		overflow: visible;
+	}
+	#Mobile_Bachelor_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Bachelor_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 60.051px;
+		height: 23.095px;
+		left: 3px;
+		top: 1px;
+		width: 60px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Bachelor_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Top-up_Degree {
+		position: absolute;
+		width: 69.72px;
+		height: 24.166px;
+		left: 90.735px;
+		top: 414.384px;
+		overflow: visible;
+	}
+	#Mobile_Top-up_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Top-up_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 60.051px;
+		height: 23.095px;
+		left: 4px;
+		top: 0px;
+		width: 60px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Top-up_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Professional_Certificat {
+		position: absolute;
+		width: 81.02px;
+		height: 22.09px;
+		left: 214.5px;
+		top: 315.019px;
+		overflow: visible;
+	}
+	#Mobile_Professional_Certificat_du {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Professional_Certificat_do {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+
+		width: 60.051px;
+		height: 23.095px;
+		left: 13px;
+		top: 5.514px;
+		width: 40px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Professional_Certificat_do:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Higher_Education_instit_dw {
+		position: absolute;
+		width: 288.054px;
+		height: 27.964px;
+		left: 11.33px;
+		top: 347.967px;
+		overflow: visible;
+	}
+	#Mobile_Higher_Education_instit_dx {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Higher_Education_instit_dx {
+		position: absolute;
+		overflow: visible;
+		width: 288.054px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions_dy {
+		left: 83.966px;
+		top: 7.687px;
+		position: absolute;
+		overflow: visible;
+		width: 111px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 9px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Higher_Diploma {
+		position: absolute;
+		width: 81.018px;
+		height: 22.095px;
+		left: 157.21px;
+		top: 285.991px;
+		overflow: visible;
+	}
+	#Mobile_Higher_Diploma_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Higher_Diploma_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 75px;
+		height: 23.095px;
+		left: 1px;
+		top: 5.514px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Higher_Diploma_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Diploma {
+		position: absolute;
+		width: 81.02px;
+		height: 22.095px;
+		left: 90.484px;
+		top: 257.896px;
+		overflow: visible;
+	}
+	#Mobile_Diploma_Button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Diploma_Button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 144.051px;
+		height: 23.095px;
+		left: 3px;
+		top: 1px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_Diploma_Button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_Higher_Education_and_Te {
+		position: absolute;
+		width: 214.363px;
+		height: 27.964px;
+		left: 85.021px;
+		top: 217.307px;
+		overflow: visible;
+	}
+	#Mobile_Higher_Education_and_Te_d {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Higher_Education_and_Te_d {
+		position: absolute;
+		overflow: visible;
+		width: 214.363px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_and_Technical {
+		left: 41.364px;
+		top: 3.83px;
+		position: absolute;
+		overflow: visible;
+		width: 123px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_GCE_A_-_Level__________ {
+		position: absolute;
+		width: 70.552px;
+		height: 22.095px;
+		left: 10.704px;
+		top: 183.617px;
+		overflow: visible;
+	}
+	#Mobile_GCE_A_-_Level_button___ {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_GCE_A_-_Level_button___ {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 144.051px;
+		height: 33.095px;
+		left: 1px;
+		top: 1px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_GCE_A_-_Level_button___:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_GCE_O_-_Level__________ {
+		position: absolute;
+		width: 70.552px;
+		height: 22.095px;
+		left: 83.236px;
+		top: 160.624px;
+		overflow: visible;
+	}
+	#Mobile_GCE_O_-_Level_button___ {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_GCE_O_-_Level_button___ {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 144.051px;
+		height: 33.095px;
+		left: 8px;
+		top: 0px;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+
+	}
+	.Mobile_GCE_O_-_Level_button___:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Mobile_NVQ_Certificate {
+		position: absolute;
+		width: 135.051px;
+		height: 22.095px;
+		left: 164.332px;
+		top: 159.204px;
+		overflow: visible;
+	}
+	#Mobile_NVQ_Certificate_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_NVQ_Certificate_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 144.051px;
+		height: 23.095px;
+		left: 36.46px;
+		top: 1.213px;
+		position: absolute;
+		overflow: visible;
+		width: 70px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 6px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(34,45,56,1);
+	}
+	.Mobile_NVQ_Certificate_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Mobile_Technical_and_Vocationa {
+		position: absolute;
+		width: 135.051px;
+		height: 27.964px;
+		left: 164.332px;
+		top: 96.32px;
+		overflow: visible;
+	}
+	#Mobile_Technical_and_Vocationa_ei {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Technical_and_Vocationa_ei {
+		position: absolute;
+		overflow: visible;
+		width: 135.051px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Technical_and_Vocational_Educa {
+		left: 22.815px;
+		top: 3.991px;
+		position: absolute;
+		overflow: visible;
+		width: 83px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Senior_Secondary_School {
+		position: absolute;
+		width: 141.94px;
+		height: 27.964px;
+		left: 12.165px;
+		top: 96.32px;
+		overflow: visible;
+	}
+	#Mobile_Senior_Secondary_School_el {
+		fill: rgba(34,45,56,1);
+	}
+	.Mobile_Senior_Secondary_School_el {
+		position: absolute;
+		overflow: visible;
+		width: 141.94px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Senior_Secondary_School {
+		left: 25.878px;
+		top: 8.371px;
+		position: absolute;
+		overflow: visible;
+		width: 83px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 8px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Junior_Secondary_School {
+		position: absolute;
+		width: 288.054px;
+		height: 27.964px;
+		left: 11.33px;
+		top: 44.88px;
+		overflow: visible;
+	}
+	#Mobile_Junior_Secondary_School_eo {
+		fill: rgba(34,45,56,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Junior_Secondary_School_eo {
+		position: absolute;
+		overflow: visible;
+		width: 288.054px;
+		height: 27.964px;
+		left: 0px;
+		top: 0px;
+	}
+	#Junior_Secondary_School_ {
+		left: 93.906px;
+		top: 7.591px;
+		position: absolute;
+		overflow: visible;
+		width: 95px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 9px;
+		color: rgba(255,255,255,1);
+	}
+	#Mobile_Primarry_School {
+		position: absolute;
+		width: 288.054px;
+		height: 27.619px;
+		left: 11.33px;
+		top: 0px;
+		overflow: visible;
+	}
+	#Mobile_Primary_School_button {
+		fill: rgba(34,45,56,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Mobile_Primary_School_button {
+		position: absolute;
+		overflow: visible;
+		width: 288.054px;
+		height: 27.619px;
+		left: 0px;
+		top: 0px;
+	}
+	#Primary_School_ {
+		left: 113.75px;
+		top: 5.818px;
+		position: absolute;
+		overflow: visible;
+		width: 59px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 9px;
+		color: rgba(255,255,255,1);
+	}
+	#It_is_very_important_to_unders {
+		left: 48px;
+		top: 55px;
+		position: absolute;
+		overflow: visible;
+		width: 309px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 9px;
+		color: rgba(207, 0, 15, 1);
+	}
+	#Header {
+		position: absolute;
+		width: 382px;
+		height: 40px;
+		left: -4px;
+		top: -3px;
+		overflow: visible;
+	}
+	#Rectangle_5 {
+		fill: rgba(255,255,255,1);
+	}
+	.Rectangle_5 {
+		filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 400px;
+		height: 58px;
+		left: 0px;
+		top: 13px;
+
+	}
+	#Rectangle_6 {
+		fill: rgba(255,255,255,1);
+	}
+	.Rectangle_6 {
+		background-color:#000000;
+		position: absolute;
+		overflow: visible;
+		width: 400px;
+		height: 30px;
+		left: 0px;
+		top: -17px;
+
+	}
+
+	.dropbtn {
+	  background-color: rgba(245,165,29,1);
+	  color: white;
+	  padding: 09px;
+	  font-size: 14px;
+	  border: none;
+
+	}
+
+	.dropbtn:hover, .dropbtn:focus {
+	  background-color: rgba(245,165,29,1);
+	}
+
+	.dropdown {
+
+	  display: inline-block;
+	  position: absolute;
+	  overflow: visible;
+	  width: 60px;
+	  height: 20px;
+	  left: 305px;
+	  top: 15px;
+	}
+
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  background-color: #fff;
+	  min-width: 350px;
+	  overflow: auto;
+	  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+	  right: 0;
+	  z-index: 1;
+	}
+
+	.dropdown-content a {
+	  padding: 5px 16px;
+	  font-family: Calibri;
+	  text-decoration: none;
+	  display: block;
+	  color: #7a7777;
+	  font-size: 12px;
+	}
+
+	.dropdown a:hover {background-color: #ddd;}
+
+	.show {display: block;}
+
+
+	#Mycourselk_LOGO_png {
+		position: absolute;
+		width: 82px;
+		height: 26px;
+		left: 40px;
+		top: 20px;
+		overflow: visible;
+	}
+	#HOME {
+		left: 161px;
+		top: 19px;
+		position: absolute;
+		overflow: visible;
+		width: 19px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 7px;
+		color: rgba(251,251,251,1);
+	}
+	#PATH_WAY {
+		left: 204px;
+		top: 18px;
+		position: absolute;
+		overflow: visible;
+		width: 31px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 7px;
+		color: rgba(245,165,29,1);
+	}
+	#ABOUT_US {
+		left: 244px;
+		top: 18px;
+		position: absolute;
+		overflow: visible;
+		width: 31px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 7px;
+		color: rgba(129,122,122,1);
+	}
+	#BLOG {
+		left: 284px;
+		top: 18px;
+		position: absolute;
+		overflow: visible;
+		width: 17px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 7px;
+		color: rgba(129,122,122,1);
+	}
+	#CONTACTS {
+		left: 310px;
+		top: 18px;
+		position: absolute;
+		overflow: visible;
+		width: 33px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 7px;
+		color: rgba(129,122,122,1);
+	}
+	#Footer {
+		position: absolute;
+		width: 375px;
+		height: 99px;
+		left: 0px;
+		top: 829px;
+		overflow: visible;
+	}
+	#Rectangle_3 {
+		fill: rgba(34,45,56,1);
+	}
+	.Rectangle_3 {
+		position: absolute;
+		overflow: visible;
+		width: 375px;
+		height: 99px;
+		left: 0px;
+		top: 0px;
+	}
+	#Rectangle_4 {
+		fill: rgba(245,165,29,1);
+	}
+	.Rectangle_4 {
+		position: absolute;
+		overflow: visible;
+		width: 375px;
+		height: 20px;
+		left: 0px;
+		top: 79px;
+	}
+	#Profits_Global_PVT_LTD {
+		left: 107px;
+		top: 86px;
+		position: absolute;
+		overflow: visible;
+		width: 49px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 5px;
+		color: rgba(255,255,255,1);
+	}
+
+	a.Profits_Global_PVT_LTD:link {color:#ffff;text-decoration:none;}
+	a.Profits_Global_PVT_LTD:visited {color:#ffff;text-decoration:none;}
+	a.Profits_Global_PVT_LTD:hover {text-decoration:underline;}
+
+	#Read_more_ {
+		left: 52px;
+		top: 26px;
+		position: absolute;
+		overflow: visible;
+		width: 20px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: bold;
+		font-size: 4px;
+		color: rgba(32,186,235,1);
+	}
+
+	a.Read_more_:link {color:#0a72ae;text-decoration:none;}
+	a.Read_more_:visited {color:#0a72ae;text-decoration:none;}
+	a.Read_more_:hover {color:#0a93ae;text-decoration:none;}
+
+	#MyCourse_lk_is_the_first_and_l {
+		left: 18px;
+		top: 16px;
+		position: absolute;
+		overflow: visible;
+		width: 92px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(255,255,255,1);
+
+	}
+	#-tc {
+		left: 209px;
+		top: 56px;
+		position: absolute;
+		overflow: visible;
+		width: 13px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+
+	}
+
+	a.-tc:link {color:#A9A9A9;text-decoration:none;}
+	a.-tc:visited {color:#ffff;text-decoration:none;}
+	a.-tc:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Events {
+		left: 209px;
+		top: 41px;
+		position: absolute;
+		overflow: visible;
+		width: 13px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+
+	a.-Events:link {color:#A9A9A9;text-decoration:none;}
+	a.-Events:visited {color:#ffff;text-decoration:none;}
+	a.-Events:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Courses {
+		left: 209px;
+		top: 26px;
+		position: absolute;
+		overflow: visible;
+		width: 15px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+
+	a.-Courses:link {color:#A9A9A9;text-decoration:none;}
+	a.-Courses:visited {color:#ffff;text-decoration:none;}
+	a.-Courses:hover {color:#f5a51d;text-decoration:none;}
+
+	#-FAQs {
+		left: 168px;
+		top: 56px;
+		position: absolute;
+		overflow: visible;
+		width: 11px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+
+	a.-FAQs:link {color:#A9A9A9;text-decoration:none;}
+	a.-FAQs:visited {color:#ffff;text-decoration:none;}
+	a.-FAQs:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Pathway {
+		left: 168px;
+		top: 41px;
+		position: absolute;
+		overflow: visible;
+		width: 16px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+
+	a.-Pathway:link {color:#A9A9A9;text-decoration:none;}
+	a.-Pathway:visited {color:#ffff;text-decoration:none;}
+	a.-Pathway:hover {color:#f5a51d;text-decoration:none;}
+
+	#-_About_Us {
+		left: 168px;
+		top: 26px;
+		position: absolute;
+		overflow: visible;
+		width: 19px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+
+	a.-_About_Us:link {color:#A9A9A9;text-decoration:none;}
+	a.-_About_Us:visited {color:#ffff;text-decoration:none;}
+	a.-_About_Us:hover {color:#f5a51d;text-decoration:none;}
+
+	#Quick_Links {
+		left: 167px;
+		top: 13px;
+		position: absolute;
+		overflow: visible;
+		width: 25px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 5px;
+		color: rgba(255,255,255,1);
+	}
+	#infoprofitsglobalco {
+		left: 281px;
+		top: 43px;
+		position: absolute;
+		overflow: visible;
+		width: 36px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+	#ID94_71_113_5199_94_75_005_927 {
+		left: 281px;
+		top: 26px;
+		position: absolute;
+		overflow: visible;
+		width: 29px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 4px;
+		color: rgba(148,148,148,1);
+	}
+	#Contact_Info {
+		left: 281px;
+		top: 14px;
+		position: absolute;
+		overflow: visible;
+		width: 27px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 5px;
+		color: rgba(255,255,255,1);
+	}
+}
+@media (min-width: 765px) and (max-width: 3840px) {
+	.mediaViewInfo {
+		--web-view-name: Desktop 1186*768;
+		--web-view-id: Desktop_1186768;
+		--web-scale-to-fit: true;
+		--web-scale-to-fit-type: width;
+		--web-enable-scale-up: true;
+		--web-scale-on-resize: true;
+		--web-center-horizontally: true;
+		--web-center-vertically: true;
+		--web-application: true;
+		--web-enable-deep-linking: true;
+	}
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		border: none;
+	}
+	#Desktop_1186768 {
+		position: absolute;
+		display: block;
+		width: 1186px;
+		height: 2075px;
+		background-color: rgba(255,255,255,1);
+		overflow: hidden;
+		--web-view-name: Desktop 1186*768;
+		--web-view-id: Desktop_1186768;
+		--web-scale-to-fit: true;
+		--web-scale-to-fit-type: width;
+		--web-enable-scale-up: true;
+		--web-scale-on-resize: true;
+		--web-center-horizontally: true;
+		--web-center-vertically: true;
+		--web-application: true;
+		--web-enable-deep-linking: true;
+	}
+
+	#Footer_fk {
+		position: absolute;
+		width: 1200px;
+		height: 347px;
+		left: 0px;
+		top: 1750px;
+		overflow: visible;
+	}
+
+	#Rectangle_3_fl {
+		fill: #153039;
+	}
+	.Rectangle_3_fl {
+		position: absolute;
+		overflow: visible;
+		width: 1200px;
+		height: 320px;
+		left: 0px;
+		top: 0px;
+	}
+	#Rectangle_5_fm {
+		fill:  	#000000;
+	}
+	.Rectangle_5_fm {
+		position: absolute;
+		overflow: visible;
+		width: 1200px;
+		height: 80px;
+		left: 0px;
+		top: -1750px;
+	}
+	#Rectangle_4_fm {
+		fill: rgba(245,165,29,1);
+	}
+	.Rectangle_4_fm {
+		position: absolute;
+		overflow: visible;
+		width: 1200px;
+		height: 40px;
+		left: 0px;
+		top: 280px;
+	}
+	#Profits_Global_PVT_LTD_fn {
+		left: 370px;
+		top: 302px;
+		position: absolute;
+		overflow: visible;
+		width: 207px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: rgba(255,255,255,1);
+	}
+
+	a.Read_more__fo:link {color:#0a72ae;text-decoration:none;}
+	a.Read_more__fo:visited {color:#0a72ae;text-decoration:none;}
+	a.Read_more__fo:hover {color:#0a93ae;text-decoration:none;}
+
+	#Read_more__fo {
+		left: 130px;
+		top: 152px;
+		position: absolute;
+		overflow: visible;
+		width: 74px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: bold;
+		font-size: 14px;
+		color: #0a72ae;
+
+	}
+	#MyCourse_lk_is_the_first_and_l_fp {
+		left: 112px;
+		top: 99px;
+		position: absolute;
+		overflow: visible;
+		width: 315px;
+		height: 80px;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+
+	a.-tc_fq:link {color:#A9A9A9;text-decoration:none;}
+	a.-tc_fq:visited {color:#ffff;text-decoration:none;}
+	a.-tc_fq:hover {color:#f5a51d;text-decoration:none;}
+
+	#-tc_fq {
+		left: 605.71px;
+		top: 196px;
+		position: absolute;
+		overflow: visible;
+		width: 50px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+
+	a.-Events_fq:link {color:#A9A9A9;text-decoration:none;}
+	a.-Events_fq:visited {color:#ffff;text-decoration:none;}
+	a.-Events_fq:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Events_fq {
+		left: 605.71px;
+		top: 147px;
+		position: absolute;
+		overflow: visible;
+		width: 50px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+
+	a.-Courses_fr:link {color:#A9A9A9;text-decoration:none;}
+	a.-Courses_fr:visited {color:#ffff;text-decoration:none;}
+	a.-Courses_fr:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Courses_fr {
+		left: 605.71px;
+		top: 98px;
+		position: absolute;
+		overflow: visible;
+		width: 59px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+
+	}
+
+	a.-FAQs_fs:link {color:#A9A9A9;text-decoration:none;}
+	a.-FAQs_fsr:visited {color:#ffff;text-decoration:none;}
+	a.-FAQs_fs:hover {color:#f5a51d;text-decoration:none;}
+
+	#-FAQs_fs {
+		left: 453.149px;
+		top: 196px;
+		position: absolute;
+		overflow: visible;
+		width: 42px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+
+	a.-Pathway_ft:link {color:#A9A9A9;text-decoration:none;}
+	a.-Pathway_ft:visited {color:#ffff;text-decoration:none;}
+	a.-Pathway_ft:hover {color:#f5a51d;text-decoration:none;}
+
+	#-Pathway_ft {
+		left: 453.149px;
+		top: 147px;
+		position: absolute;
+		overflow: visible;
+		width: 62px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+
+	a.-_About_Us_fu:link {color:#A9A9A9;text-decoration:none;}
+	a.-_About_Us_fu:visited {color:#ffff;text-decoration:none;}
+	a.-_About_Us_fu:hover {color:#f5a51d;text-decoration:none;}
+
+	#-_About_Us_fu {
+		left: 453.149px;
+		top: 98px;
+		position: absolute;
+		overflow: visible;
+		width: 71px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		color: #aab1b9;
+	}
+	#Quick_Links_fv {
+		left: 453.149px;
+		top: 45px;
+		position: absolute;
+		overflow: visible;
+		width: 91px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 19px;
+		color: #ffff;
+	}
+	#infoprofitsglobalco_fw {
+		left: 786.495px;
+		top: 153px;
+		position: absolute;
+		overflow: visible;
+		width: 143px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 16px;
+		color: #aab1b9;
+	}
+	#ID94_71_113_5199_94_75_005_927_fx {
+		left: 786.495px;
+		top: 98px;
+		position: absolute;
+		overflow: visible;
+		width: 111px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 16px;
+		color: #aab1b9;
+	}
+	#Contact_Info_fy {
+		left: 786.495px;
+		top: 50px;
+		position: absolute;
+		overflow: visible;
+		width: 98px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 19px;
+		color: #ffff;
+	}
+	#Diagram {
+		position: absolute;
+		width: 984.768px;
+		height: 1378.891px;
+		left: 100.616px;
+		top: 250px;
+		overflow: visible;
+	}
+	#Arrow_Set {
+		position: absolute;
+		width: 893.796px;
+		height: 1312.959px;
+		left: 0px;
+		top: 55.741px;
+		overflow: visible;
+	}
+	#Arrow_f {
+		position: absolute;
+		width: 13.935px;
+		height: 47.639px;
+		left: 270.502px;
+		top: 91.017px;
+		overflow: visible;
+	}
+	#Line_7_f {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_f {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 44.198px;
+		left: 7.215px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_f {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_f {
+		overflow: visible;
+		position: absolute;
+		width: 13.935px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,41.3678) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_ga {
+		position: absolute;
+		width: 13.935px;
+		height: 47.639px;
+		left: 760.411px;
+		top: 91.017px;
+		overflow: visible;
+	}
+	#Line_7_ga {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ga {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 44.198px;
+		left: 6.945px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ga {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ga {
+		overflow: visible;
+		position: absolute;
+		width: 13.935px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,41.3678) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gb {
+		position: absolute;
+		width: 20.903px;
+		height: 70.373px;
+		left: 400.953px;
+		top: 195.093px;
+		overflow: visible;
+	}
+	#Line_7_gb {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gb {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 67.937px;
+		left: 10.386px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gb {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gb {
+		overflow: visible;
+		position: absolute;
+		width: 20.903px;
+		height: 5.574px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,64.7988) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gc {
+		position: absolute;
+		width: 20.903px;
+		height: 71.611px;
+		left: 400.953px;
+		top: 312.093px;
+		overflow: visible;
+	}
+	#Line_7_gc {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gc {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 69.175px;
+		left: 10.386px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gc {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gc {
+		overflow: visible;
+		position: absolute;
+		width: 20.903px;
+		height: 5.574px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,66.0374) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gd {
+		position: absolute;
+		width: 19.509px;
+		height: 70.373px;
+		left: 761.411px;
+		top: 195.093px;
+		overflow: visible;
+	}
+	#Line_7_ge {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ge {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 67.865px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gf {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gf {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(-1px, 0px) matrix(1,0,0,1,1,64.1021) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gg {
+		position: absolute;
+		width: 19.509px;
+		height: 73.766px;
+		left: 761.411px;
+		top: 311.452px;
+		overflow: visible;
+	}
+	#Line_7_gh {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gh {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 69.259px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gi {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gi {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,67.4956) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_gj {
+		position: absolute;
+		width: 19.509px;
+		height: 107.998px;
+		left: 623.733px;
+		top: 434.398px;
+		overflow: visible;
+	}
+	#Line_7_gk {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gk {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 105.49px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gl {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gl {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,101.7272) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gm {
+		position: absolute;
+		width: 19.509px;
+		height: 62.19px;
+		left: 624.742px;
+		top: 587.205px;
+		overflow: visible;
+	}
+	#Line_7_gn {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gn {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 59.682px;
+		left: 9.599px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_go {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_go {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,55.919) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gp {
+		position: absolute;
+		width: 19.509px;
+		height: 31.095px;
+		left: 873.138px;
+		top: 618.3px;
+		overflow: visible;
+	}
+	#Line_7_gq {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gq {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 28.587px;
+		left: 10.586px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gr {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gr {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,24.8241) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gs {
+		position: absolute;
+		width: 19.509px;
+		height: 43.155px;
+		left: 401.755px;
+		top: 441.05px;
+		overflow: visible;
+	}
+	#Line_7_gt {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gt {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 40.647px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gu {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gu {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,36.8837) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gv {
+		position: absolute;
+		width: 19.509px;
+		height: 108.695px;
+		left: 155.866px;
+		top: 705.426px;
+		overflow: visible;
+	}
+	#Line_7_gw {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gw {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 106.187px;
+		left: 9.575px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_gx {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_gx {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,102.4239) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_gy {
+		position: absolute;
+		width: 19.509px;
+		height: 34.141px;
+		left: 179.676px;
+		top: 864.288px;
+		overflow: visible;
+	}
+	#Line_7_gz {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_gz {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 31.634px;
+		left: -15px;
+		top: -3px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_g {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_g {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,27.8704) rotate(180deg);
+		transform-origin: center;
+		left: -25.50px;
+		top: -2px;
+	}
+	#Arrow_g {
+		position: absolute;
+		width: 19.509px;
+		height: 32.748px;
+		left: 180.831px;
+		top: 1112.728px;
+		overflow: visible;
+	}
+	#Line_7_g {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_g {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 30.24px;
+		left: -15px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ha {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ha {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,26.4769) rotate(180deg);
+		transform-origin: center;
+		left: -25px;
+		top: 0px;
+	}
+	#Arrow_ha {
+		position: absolute;
+		width: 19.509px;
+		height: 67.079px;
+		left: 400.459px;
+		top: 828.259px;
+		overflow: visible;
+	}
+	#Line_7_ha {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ha {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 64.572px;
+		left: 9.575px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hb {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hb {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,60.8086) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_hb {
+		position: absolute;
+		width: 19.509px;
+		height: 106.605px;
+		left: 655.034px;
+		top: 790.824px;
+		overflow: visible;
+	}
+	#Line_7_hb {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hb {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 104.097px;
+		left: 9.576px;
+		top: -1.5px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hc {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hc {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,100.3337) rotate(180deg);
+		transform-origin: center;
+		left: -1px;
+		top: -1.5px;
+	}
+	#Arrow_hc {
+		position: absolute;
+		width: 19.509px;
+		height: 107.301px;
+		left: 179.211px;
+		top: 953.17px;
+		overflow: visible;
+	}
+	#Line_7_hc {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hc {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 104.794px;
+		left: -15px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hd {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hd {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,101.0304) rotate(180deg);
+		transform-origin: center;
+		left: -25px;
+		top: 0px;
+	}
+	#Arrow_hd {
+		position: absolute;
+		width: 19.509px;
+		height: 70.373px;
+		left: 400.595px;
+		top: 952.867px;
+		overflow: visible;
+	}
+	#Line_7_he {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_he {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 67.865px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hf {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hf {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(-1px, 0px) matrix(1,0,0,1,1,64.1021) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_hg {
+		position: absolute;
+		width: 19.509px;
+		height: 70.373px;
+		left: 400.577px;
+		top: 1074.406px;
+		overflow: visible;
+	}
+	#Line_7_hh {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hh {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 67.865px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hi {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hi {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,64.1021) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_hj {
+		position: absolute;
+		width: 19.509px;
+		height: 70.373px;
+		left: 400.577px;
+		top: 1201.914px;
+		overflow: visible;
+	}
+	#Line_7_hk {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hk {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 67.865px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hl {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hl {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,64.1021) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_hm {
+		position: absolute;
+		width: 19.509px;
+		height: 106.605px;
+		left: 654.536px;
+		top: 1039.568px;
+		overflow: visible;
+	}
+	#Line_7_hn {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hn {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 104.097px;
+		left: 9.576px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ho {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ho {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,100.3337) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: -1px;
+	}
+	#Arrow_hp {
+		position: absolute;
+		width: 19.509px;
+		height: 77.341px;
+		left: 398.449px;
+		top: 704.819px;
+		overflow: visible;
+	}
+	#Line_7_hq {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hq {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 74.833px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hr {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hr {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(1px, 1px) matrix(1,0,0,1,-1,70.0697) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_hs {
+		position: absolute;
+		width: 19.509px;
+		height: 35.535px;
+		left: 655.034px;
+		top: 705.819px;
+		overflow: visible;
+	}
+	#Line_7_ht {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ht {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 32.679px;
+		left: 9.576px;
+		top: -1px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hu {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hu {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,29.264) rotate(180deg);
+		transform-origin: center;
+		left: -1px;
+		top: 0px;
+	}
+	#Arrow_hv {
+		position: absolute;
+		width: 19.509px;
+		height: 134.155px;
+		left: 874.286px;
+		top: 441.05px;
+		overflow: visible;
+	}
+	#Line_7_hw {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hw {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 131.299px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_hx {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_hx {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(-1px, 0px) matrix(1,0,0,1,1,127.8837) rotate(180deg);
+		transform-origin: center;
+		left: -1px;
+		top: 0px;
+	}
+	#Arrow_hy {
+		position: absolute;
+		width: 19.509px;
+		height: 35.535px;
+		left: 654.554px;
+		top: 952.867px;
+		overflow: visible;
+	}
+	#Line_7_hz {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_hz {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 32.679px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_h {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_h {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(-1px, 0px) matrix(1,0,0,1,1,29.264) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_h {
+		position: absolute;
+		width: 19.509px;
+		height: 288.459px;
+		left: 155.297px;
+		top: 360.922px;
+		overflow: visible;
+	}
+	#Line_7_h {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_h {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 285.952px;
+		left: 9.576px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ia {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ia {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,282.1884) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_dash_h {
+		position: absolute;
+		width: 236.776px;
+		height: 476.889px;
+		left: 0px;
+		top: 836.07px;
+		overflow: visible;
+	}
+	#Line_7_ia {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 70px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ia {
+		overflow: visible;
+		position: absolute;
+		width: 70px;
+		height: 6.936px;
+		left: 36.408px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Path_12_h {
+		fill: rgba(112,112,112,1);
+	}
+	.Path_12_h {
+		overflow: visible;
+		position: absolute;
+		width: 21px;
+		height: 1px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,9.1008,90.1729) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Path_13_h {
+		fill: rgba(0,0,0,0);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 240px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Path_13_h {
+		overflow: visible;
+		position: absolute;
+		width: 230px;
+		height: 6.936px;
+		left: 114.768px;
+		top: 462.826px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Line_7_ib {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-dasharray: 8 8;
+		stroke-dashoffset: 0;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ib {
+		overflow: visible;
+		position: absolute;
+		width: 10.175px;
+		height: 459.524px;
+		left: 0px;
+		top: 0.635px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_4 {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_4 {
+		overflow: visible;
+		position: absolute;
+		width: 20.509px;
+		height: 9.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,222.2076,462.4282) rotate(91deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_ia {
+		position: absolute;
+		width: 15.789px;
+		height: 34.727px;
+		left: 502.651px;
+		top: 0px;
+		overflow: visible;
+	}
+	#Line_7_ic {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ic {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 31.911px;
+		left: 7.856px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_ic {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_ic {
+		overflow: visible;
+		position: absolute;
+		width: 16.694px;
+		height: 5.574px;
+		transform: translate(1.048px, 0px) matrix(1,0,0,1,-1.0001,29.0168) rotate(179deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_id {
+		position: absolute;
+		width: 16.026px;
+		height: 119.629px;
+		left: 156.049px;
+		top: 196.701px;
+		overflow: visible;
+	}
+	#Line_7_ie {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_7_ie {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 116.733px;
+		left: 8.298px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_1_if {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_1_if {
+		overflow: visible;
+		position: absolute;
+		width: 16.026px;
+		height: 5.574px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,0,114.0544) rotate(180deg);
+		transform-origin: center;
+		left: 0px;
+		top: 0px;
+	}
+	#Arrow_ig {
+		position: absolute;
+		width: 116.653px;
+		height: 49.346px;
+		left: 415.964px;
+		top: 529.05px;
+		overflow: visible;
+	}
+	#Line_8 {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 120px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_8 {
+		overflow: visible;
+		position: absolute;
+		width: 120px;
+		height: 6.936px;
+		left: 50.95px;
+		top: 36.02px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Line_9 {
+		fill: transparent;
+		stroke: rgba(112,112,112,1);
+		stroke-width: 8px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-dasharray: 6;
+		stroke-dashoffset: 0;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Line_9 {
+		overflow: visible;
+		position: absolute;
+		width: 8px;
+		height: 40.647px;
+		left: -4px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#Polygon_3 {
+		fill: rgba(112,112,112,1);
+	}
+	.Polygon_3 {
+		overflow: visible;
+		position: absolute;
+		width: 19.509px;
+		height: 6.271px;
+		transform: translate(0px, 0px) matrix(1,0,0,1,103.4245,36.3525) rotate(88deg);
+		transform-origin: center;
+		left: -2px;
+		top: 0px;
+	}
+	#Doctoral_degree__ik {
+		position: absolute;
+		width: 354.652px;
+		height: 50.864px;
+		left: 236.451px;
+		top: 1330.027px;
+		overflow: visible;
+	}
+	#Doctaral_degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Doctaral_degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 354.652px;
+		height: 50.864px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Doctaral_degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Higher_Education_institutions_in {
+		position: absolute;
+		width: 945.948px;
+		height: 56.438px;
+		left: 38.123px;
+		top: 1201.217px;
+		overflow: visible;
+	}
+	#Higher_Education_institutions_ {
+		fill: rgba(34,45,56,1);
+	}
+	.Higher_Education_institutions_ {
+		position: absolute;
+		overflow: visible;
+		width: 945.948px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions_ip {
+		left: 240.396px;
+		top: 15.206px;
+		position: absolute;
+		overflow: visible;
+		width: 183px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Masters_Degree_iq {
+		position: absolute;
+		width: 236.899px;
+		height: 50.864px;
+		left: 40.213px;
+		top: 1116.212px;
+		overflow: visible;
+	}
+	#Masters_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Masters_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 236.899px;
+		height: 50.864px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Masters_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Postgraduate_Diploma {
+		position: absolute;
+		width: 236.899px;
+		height: 50.864px;
+		left: 290.19px;
+		top: 1079.284px;
+		overflow: visible;
+	}
+	#Postgraduate_Diploma_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Postgraduate_Diploma_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 236.899px;
+		height: 50.864px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Postgraduate_Diploma_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Postgraduate_Certificate {
+		position: absolute;
+		width: 236.899px;
+		height: 50.864px;
+		left: 545.164px;
+		top: 1044.446px;
+		overflow: visible;
+	}
+	#Postgraduate_Certificate_butto {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Postgraduate_Certificate_butto {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 236.899px;
+		height: 50.864px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Postgraduate_Certificate_butto:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Higher_Education_institutions_iz {
+		position: absolute;
+		width: 945.948px;
+		height: 56.438px;
+		left: 40.214px;
+		top: 952.473px;
+		overflow: visible;
+	}
+	#Higher_Education_institutions__i {
+		fill: rgba(34,45,56,1);
+	}
+	.Higher_Education_institutions__i {
+		position: absolute;
+		overflow: visible;
+		width: 945.948px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions_i {
+		left: 240.395px;
+		top: 15.206px;
+		position: absolute;
+		overflow: visible;
+		width: 183px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Honours_bachelor_Degree {
+		position: absolute;
+		width: 202.061px;
+		height: 48.773px;
+		left: 56.632px;
+		top: 869.558px;
+		overflow: visible;
+	}
+	#Honours_bachelor_Degree_Button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Honours_bachelor_Degree_Button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 202.061px;
+		height: 65.773px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Honours_bachelor_Degree_Button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Bachelor_Degree_i {
+		position: absolute;
+		width: 202.758px;
+		height: 48.773px;
+		left: 560.628px;
+		top: 797.72px;
+		overflow: visible;
+	}
+	#Bachelor_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Bachelor_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 202.758px;
+		height: 48.773px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Bachelor_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Top-up_Degree_i {
+		position: absolute;
+		width: 196.487px;
+		height: 48.773px;
+		left: 310.478px;
+		top: 839.327px;
+		overflow: visible;
+	}
+	#Top-up_Degree_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Top-up_Degree_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 196.487px;
+		height: 48.773px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Top-up_Degree_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Professional_Certificates {
+		position: absolute;
+		width: 202.76px;
+		height: 48.77px;
+		left: 776.314px;
+		top: 630.789px;
+		overflow: visible;
+	}
+	#Professional_Certificates_butt {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Professional_Certificates_butt {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 202.76px;
+		height: 60.77px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Professional_Certificates_butt:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Higher_Education_institutions_je {
+		position: absolute;
+		width: 945.948px;
+		height: 56.438px;
+		left: 38.82px;
+		top: 705.123px;
+		overflow: visible;
+	}
+	#Higher_Education_institutions__jf {
+		fill: rgba(34,45,56,1);
+	}
+	.Higher_Education_institutions__jf {
+		position: absolute;
+		overflow: visible;
+		width: 945.948px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_institutions_jg {
+		left: 340.109px;
+		top: 15.206px;
+		position: absolute;
+		overflow: visible;
+		width: 183px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Higher_Diploma_jh {
+		position: absolute;
+		width: 202.76px;
+		height: 88.77px;
+		left: 531.265px;
+		top: 598.789px;
+		overflow: visible;
+	}
+	#Higher_Diploma_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Higher_Diploma_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 215.142px;
+		height: 53.593px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Higher_Diploma_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Diploma_jk {
+		position: absolute;
+		width: 202.76px;
+		height: 48.77px;
+		left: 302.04px;
+		top: 540.489px;
+		overflow: visible;
+	}
+	#Diploma_Button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Diploma_Button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 202.76px;
+		height: 48.77px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.Diploma_Button:hover {background-color: rgba(255, 122, 5, 1)}
+
+	#Higher_Education_and_Technical_jn {
+		position: absolute;
+		width: 693.974px;
+		height: 56.438px;
+		left: 285.794px;
+		top: 440.353px;
+		overflow: visible;
+	}
+	#Higher_Education_and_Technical_jo {
+		fill: rgba(34,45,56,1);
+	}
+	.Higher_Education_and_Technical_jo {
+		position: absolute;
+		overflow: visible;
+		width: 693.974px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Higher_Education_and_Technical_jp {
+		left: 32px;
+		top: 12.542px;
+		position: absolute;
+		overflow: visible;
+		width: 229px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#GCE_A_-_Level__________________jq {
+		position: absolute;
+		width: 235.505px;
+		height: 44.593px;
+		left: 37.73px;
+		top: 372.071px;
+		overflow: visible;
+	}
+	#GCE_A_-_Level_button___ {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.GCE_A_-_Level_button___ {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 244.505px;
+		height: 62.593px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.GCE_A_-_Level_button___:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#GCE_O_-_Level__________________jt {
+		position: absolute;
+		width: 235.505px;
+		height: 44.593px;
+		left: 280.051px;
+		top: 322.601px;
+		overflow: visible;
+	}
+	#GCE_O_-_Level_button___ {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.GCE_O_-_Level_button___ {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 244.505px;
+		height: 62px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.GCE_O_-_Level_button___:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#NVQ_Certificate_jw {
+		position: absolute;
+		width: 450.805px;
+		height: 44.593px;
+		left: 533.964px;
+		top: 322.601px;
+		overflow: visible;
+	}
+	#NVQ_Certificate_button {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+
+	}
+	.NVQ_Certificate_button {
+		filter: drop-shadow(6px 6px 2px rgba(0, 0, 0, 0.161));
+		position: absolute;
+		overflow: visible;
+		width: 459.805px;
+		height: 62px;
+		left: 0px;
+		top: 0px;
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 15px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(34,45,56,1);
+	}
+
+	.NVQ_Certificate_button:hover {background-color: rgba(255, 122, 5, 1)}
+
+
+	#Technical_and_Vocational {
+		position: absolute;
+		width: 450.805px;
+		height: 56.438px;
+		left: 533.964px;
+		top: 194.396px;
+		overflow: visible;
+	}
+	#Technical_and_Vocational_buttt {
+		fill: rgba(34,45,56,1);
+	}
+	.Technical_and_Vocational_buttt {
+		position: absolute;
+		overflow: visible;
+		width: 450.805px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Technical_and_Vocational_Educa_j {
+		left: 10px;
+		top: 12.542px;
+		position: absolute;
+		overflow: visible;
+		width: 155px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Senior_Secondary_School_j {
+		position: absolute;
+		width: 473.798px;
+		height: 56.438px;
+		left: 41.607px;
+		top: 194.396px;
+		overflow: visible;
+	}
+	#Senior_Secondary_School_button {
+		fill: rgba(34,45,56,1);
+	}
+	.Senior_Secondary_School_button {
+		position: absolute;
+		overflow: visible;
+		width: 473.798px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Senior_Secondary_School_ka {
+		left: 125.616px;
+		top: 12.206px;
+		position: absolute;
+		overflow: visible;
+		width: 157px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Junior_Secondary_School__j {
+		position: absolute;
+		width: 945.948px;
+		height: 56.438px;
+		left: 38.82px;
+		top: 90.579px;
+		overflow: visible;
+	}
+	#Junior_Secondary_SchoolButton_ {
+		fill: rgba(34,45,56,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Junior_Secondary_SchoolButton_ {
+		position: absolute;
+		overflow: visible;
+		width: 945.948px;
+		height: 56.438px;
+		left: 0px;
+		top: 0px;
+	}
+	#Junior_Secondary_School__ka {
+		left: 360.828px;
+		top: 16.206px;
+		position: absolute;
+		overflow: visible;
+		width: 158px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#Primarry_School {
+		position: absolute;
+		width: 945.948px;
+		height: 55.741px;
+		left: 38.82px;
+		top: 0px;
+		overflow: visible;
+	}
+	#Primary_School_button {
+		fill: rgba(34,45,56,1);
+		stroke: rgba(112,112,112,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Primary_School_button {
+		position: absolute;
+		overflow: visible;
+		width: 945.948px;
+		height: 55.741px;
+		left: 0px;
+		top: 0px;
+	}
+	#Primary_School {
+		left: 395.917px;
+		top: 15.509px;
+		position: absolute;
+		overflow: visible;
+		width: 95px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(255,255,255,1);
+	}
+	#It_is_very_important_to_unders_kb {
+		left: 135px;
+		top: 130px;
+		position: absolute;
+		overflow: visible;
+		width: 905px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 23px;
+		color: rgba(207, 0, 15, 1);
+	}
+	#Header_kc {
+		position: absolute;
+		width: 1269.264px;
+		height: 0px;
+		left: -14.597px;
+		top: 28px;
+		overflow: visible;
+	}
+	#Footer_Background_white {
+		fill: rgba(255,255,255,1);
+	}
+	.Footer_Background_white {
+		filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.161));
+		overflow: visible;
+		position: absolute;
+		width: 1287.264px;
+		height: 126px;
+		left: 0px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+
+	}
+	#Mycourselk_LOGO_png_kf {
+		position: absolute;
+		width: 187px;
+		height: 55px;
+		left: 127.597px;
+		top: 14px;
+		overflow: visible;
+	}
+
+	a.HOME_kg:link {color:rgba(251,251,251,1);text-decoration:none;}
+	a.HOME_kg:visited {color:rgba(251,251,251,1);text-decoration:none;}
+	a.HOME_kg:hover {text-decoration:underline;}
+
+	a.ABOUT_US_ki:link {color:#7F7F7F;text-decoration:none;}
+	a.ABOUT_US_ki:visited {color:rgba(245,165,29,1);text-decoration:none;}
+	a.ABOUT_US_ki:hover {color:#f5a51d;text-decoration:none;}
+
+	a.PATH_WAY_kh:link {color:#7F7F7F;text-decoration:none;}
+	a.PATH_WAY_kh:visited {color:rgba(245,165,29,1);text-decoration:none;}
+	a.PATH_WAY_kh:hover {color:#f5a51d;text-decoration:none;}
+
+	a.ABOUT_US_ki:link {color:#7F7F7F;text-decoration:none;}
+	a.ABOUT_US_ki:visited {color:rgba(245,165,29,1);text-decoration:none;}
+	a.ABOUT_US_ki:hover {color:#f5a51d;text-decoration:none;}
+
+	a.BLOG_kj:link {color:#7F7F7F;text-decoration:none;}
+	a.BLOG_kj:visited {color:rgba(245,165,29,1);text-decoration:none;}
+	a.BLOG_kj:hover {color:#f5a51d;text-decoration:none;}
+
+	a.CONTACTS_kk:link {color:#7F7F7F;text-decoration:none;}
+	a.CONTACTS_kk:visited {color:#f5a51d;text-decoration:none;}
+	a.CONTACTS_kk:hover {color:#f5a51d;text-decoration:none;}
+
+	a.Profits_Global_PVT_LTD_fn:link {color:#ffff;text-decoration:none;}
+	a.Profits_Global_PVT_LTD_fn:visited {color:#ffff;text-decoration:none;}
+	a.Profits_Global_PVT_LTD_fn:hover {text-decoration:underline;}
+
+
+	#HOME_kg {
+		left: 474px;
+		top: 34px;
+		position: absolute;
+		overflow: visible;
+		width: 27px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 14px;
+		color: rgba(251,251,251,1);
+
+	}
+	#Home_Button_ke {
+		fill: rgba(245,165,29,1);
+		stroke: rgba(245,165,29,1);
+		stroke-width: 1px;
+		stroke-linejoin: miter;
+		stroke-linecap: butt;
+		stroke-miterlimit: 4;
+		shape-rendering: auto;
+	}
+	.Home_Button_ke {
+		position: absolute;
+		overflow: visible;
+		width: 67px;
+		height: 30px;
+		left: 459.326px;
+		top: 27px;
+
+		background-color: rgba(245,165,29,1);
+		color: #fff;
+		border-radius: 4px;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 24px;
+		font-color:rgba(245,165,29,1);
+		color: rgba(245,165,29,1);
+	}
+
+	#PATH_WAY_kh {
+		left: 568px;
+		top: 34px;
+		position: absolute;
+		overflow: visible;
+		width: 59px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 14px;
+		color: rgba(245,165,29,1);
+	}
+	#ABOUT_US_ki {
+		left: 660px;
+		top: 34px;
+		position: absolute;
+		overflow: visible;
+		width: 61px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 14px;
+		color: rgba(129,122,122,1);
+	}
+	#BLOG_kj {
+		left: 757px;
+		top: 34px;
+		position: absolute;
+		overflow: visible;
+		width: 33px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 14px;
+		color: rgba(129,122,122,1);
+	}
+	#CONTACTS_kk {
+		left: 830px;
+		top: 34px;;
+		position: absolute;
+		overflow: visible;
+		width: 65px;
+		white-space: nowrap;
+		text-align: center;
+		font-family: Calibri;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 14px;
+		color: rgba(129,122,122,1);
+	}
+}

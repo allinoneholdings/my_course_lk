@@ -1,0 +1,32 @@
+.navbar-nav .login{
+    background: #CEA707;
+}
+.product a{
+    color: #999;
+}
+.feature-content h5 a{
+    color: #CEA707;
+}
+.feature-content .meta-tag span a{
+    color: #999;
+}
+.feature-content .listing-bottom h5{
+    color: #CEA707;
+    font-weight: 700;
+    font-size: 20px;
+}
+.login a.Createacc{
+    color: #CEA707;
+}
+.dashboard-sections .dashboardbox{
+    box-shadow:0 6px 22px rgba(0,0,0,.1)
+}
+
+.alert{
+    background: #e6b907;
+    color: #fff;
+}
+
+.alert button{
+    color: #fff;
+}
