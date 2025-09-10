@@ -91,19 +91,19 @@
                             Home
                         </a>
                     </li>
-                    <li class="nav-item {{ request()->routeIs('pathway') ? 'active' : '' }}">
-                        <a class="nav-link" href="{{ route('pathway') }}">
-                            Path way
-                        </a>
-                    </li>
                     <li class="nav-item {{ request()->routeIs('about') ? 'active' : '' }}">
                         <a class="nav-link" href="{{ route('about') }}">
                             About Us
                         </a>
                     </li>
-                    <li class="nav-item {{ request()->routeIs('contact') ? 'active' : '' }}">
-                        <a class="nav-link" href="{{ route('contact') }}">
-                            Contact Us
+                    <li class="nav-item {{ request()->routeIs('pathway') ? 'active' : '' }}">
+                        <a class="nav-link" href="{{ route('pathway') }}">
+                            Path way
+                        </a>
+                    </li>
+                    <li class="nav-item {{ request()->routeIs('institute') ? 'active' : '' }}">
+                        <a href="{{ route('institute') }}" class="nav-link">
+                            Institutes
                         </a>
                     </li>
                     <li class="nav-item {{ request()->routeIs('faq') ? 'active' : '' }}">
@@ -111,9 +111,9 @@
                         FAQ
                         </a>
                     </li>
-                    <li class="nav-item {{ request()->routeIs('institute') ? 'active' : '' }}">
-                        <a href="{{ route('institute') }}" class="nav-link">
-                            Institutes
+                    <li class="nav-item {{ request()->routeIs('contact') ? 'active' : '' }}">
+                        <a class="nav-link" href="{{ route('contact') }}">
+                            Contact Us
                         </a>
                     </li>
                 </ul>
