@@ -198,7 +198,11 @@
                             <ul class="contact-footer">
                                 <li>
                                     <strong><i class="lni-phone"></i></strong>
-                                    <span>+94 (0) 81 212 1051</span>
+                                    <span>+94 81 212 1051</span>
+                                </li>
+                                <li>
+                                    <strong><i class="lni-phone"></i></strong>
+                                    <span>+94 77 672 2709</span>
                                 </li>
                                 <li>
                                     <strong><i class="lni-envelope"></i></strong><span>info@mycourse.lk</span>
