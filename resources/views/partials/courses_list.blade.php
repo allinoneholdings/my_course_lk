@@ -11,7 +11,7 @@
                     <div class="row">
                         <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3">
                             <figure class="d-flex justify-content-center align-items-center" style="height:150px; border-radius:10px; overflow:hidden; margin:0;">
-                                <img class="img-fluid" src="{{ asset("image/$cou->logo") }}" alt="{{ $cou->institute_name }}" style="max-height:100%; max-width:100%;">
+                                <img class="img-fluid" src="{{ asset("image/logo/$cou->logo") }}" alt="{{ $cou->institute_name }}" style="max-height:100%; max-width:100%;">
                             </figure>
                         </div>
                         <div class="col-xs-9 col-sm-9 col-md-9 col-lg-9">

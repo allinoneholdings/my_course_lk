@@ -35,7 +35,7 @@
                     <div id="owl-demo" class="owl-carousel owl-theme">
                         <div class="item">
                             <div class="product-img">
-                                <img class="img-fluid" src="{{ asset("image/$courses->logo") }}" alt="{{ $courses->title }}" style="width: 30%;">
+                                <img class="img-fluid" src="{{ asset("image/logo/$courses->logo") }}" alt="{{ $courses->title }}" style="width: 30%;">
                             </div>
                         </div>
                     </div>

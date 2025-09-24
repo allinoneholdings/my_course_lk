@@ -19,15 +19,15 @@ use Illuminate\Support\Facades\Route;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
-// Route::get('/pathway/primary', [PathwayController::class, 'primary'])->name('pathway.primary');
-// Route::get('/pathway/junior-secondary', [PathwayController::class, 'juniorSecondary'])->name('pathway.juniorSecondary');
-// Route::get('/pathway/senior-secondary', [PathwayController::class, 'seniorSecondary'])->name('pathway.seniorSecondary');
-// Route::get('/pathway/gce-olevel', [PathwayController::class, 'gceOlevel'])->name('pathway.gceOlevel');
-// Route::get('/pathway/gce-alevel', [PathwayController::class, 'gceAlevel'])->name('pathway.gceAlevel');
-// Route::get('/pathway/diploma', [PathwayController::class, 'diploma'])->name('pathway.diploma');
-// Route::get('/pathway/bachelor', [PathwayController::class, 'bachelor'])->name('pathway.bachelor');
-// Route::get('/pathway/masters', [PathwayController::class, 'masters'])->name('pathway.masters');
-// Route::get('/pathway/doctorate', [PathwayController::class, 'doctorate'])->name('pathway.doctorate');
+Route::get('/pathway/primary', [PathwayController::class, 'primary'])->name('pathway.primary');
+Route::get('/pathway/junior-secondary', [PathwayController::class, 'juniorSecondary'])->name('pathway.juniorSecondary');
+Route::get('/pathway/senior-secondary', [PathwayController::class, 'seniorSecondary'])->name('pathway.seniorSecondary');
+Route::get('/pathway/gce-olevel', [PathwayController::class, 'gceOlevel'])->name('pathway.gceOlevel');
+Route::get('/pathway/gce-alevel', [PathwayController::class, 'gceAlevel'])->name('pathway.gceAlevel');
+Route::get('/pathway/diploma', [PathwayController::class, 'diploma'])->name('pathway.diploma');
+Route::get('/pathway/bachelor', [PathwayController::class, 'bachelor'])->name('pathway.bachelor');
+Route::get('/pathway/masters', [PathwayController::class, 'masters'])->name('pathway.masters');
+Route::get('/pathway/doctorate', [PathwayController::class, 'doctorate'])->name('pathway.doctorate');
 
 
 Route::get('/', [HomeController::class, 'homePage'])->name('welcome');

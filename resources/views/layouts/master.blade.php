@@ -166,8 +166,8 @@
                             <div class="col-lg-4 col-md-6 col-xs-6 col-mb-12">
                                 <div class="footer-logo">
                                   <br>
-                                  <span class="text-white" style="font-size: 12px;">Powered by:</span>
-                                  <img src="{{ asset('image/logo-white.png') }}" alt="All In One Holdings Logo" style="width: 150px;">
+                                  <!-- <span class="text-white" style="font-size: 12px;">Powered by:</span> -->
+                                  <img src="{{ asset('image/logo-white.png') }}" alt="All In One Holdings Logo" style="width: 250px;">
                               </div>
                             </div>
                         </div>

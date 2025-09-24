@@ -141,12 +141,12 @@
                         <div class="user">
                             <figure>
                             <a href="#">
-                                <img src="{{ asset(env('OTHER_URL').'/image/logo/'.$user->logo) }}" alt="{{ $user->institute_name }}" class="h-auto rounded-0 border-0" style="width: 50%;">
+                                <img src="{{ isset($user) && !empty($user->logo) ? asset('image/logo/'.$user->logo) : asset('image/logo.png') }}" alt="{{ isset($user) ? $user->institute_name : 'MyCourse.lk' }}" class="h-auto rounded-0 border-0" style="width: 50%;">
                             </a>
                             </figure>
                             <div class="usercontent">
-                                <h3>Hello {{ $user->institute_name }}!</h3>
-                                <h4>{{ $user->email }}</h4>
+                                <h3>Hello {{ isset($user) ? $user->institute_name : 'Guest' }}!</h3>
+                                <h4>{{ isset($user) ? $user->email : '' }}</h4>
                             </div>
                         </div>
                         <nav class="navdashboard">

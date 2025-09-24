@@ -10,7 +10,6 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Mail;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\Rules\File;
 use Illuminate\Support\Str;
@@ -34,73 +33,115 @@ class InstituteController extends Controller
         //
     }
 
-    /**
-     * Store a newly created resource in storage.
-     */
     public function store(Request $request)
-    {
-        // Define variables
-        $image_name = '';
+{
+    $request->validate([
+        'logo' => ['required', 'image', 'mimes:png,jpg,jpeg', 'max:2048'],
+        'institute_name' => ['required', 'regex:/^[A-z . ]*$/'],
+        'address' => ['required'],
+        'register_number' => ['required'],
+        'telephone' => ['required', 'max:11'],
+        'email' => ['required', 'email:filter', 'unique:institute,email'],
+        'website' => ['nullable', 'url:http,https'],
+    ]);
 
-        // Validate form data
-        $validate = $request->validate([
-            'logo' => ['required', File::types(['png', 'jpg', 'jpeg']), Rule::dimensions()->maxWidth(640)->maxHeight(640), File::image()->max('1mb')],
-            'institute_name' => ['required', 'regex:/^[A-z . ]*$/'],
-            'address' => ['required'],
-            'register_number' => ['required'],
-            'telephone' => ['required', 'max:11'],
-            'email' => ['required', 'email:filter', 'unique:institute,email'],
-            'website' => ['url:http,https']
-        ]);
+    $next = DB::table('institute')->select(DB::raw('COALESCE(MAX(institute_id),0)+1 AS next_id'))->first();
+    $institute_id = (int) ($next->next_id ?? 1);
 
-        // Get max institute id
-        $get_max_institute_id = DB::table('institute')
-        ->select(DB::raw('max(institute_id) as max_id'))
-        ->first();
+    $image_name = '';
+    if ($request->hasFile('logo')) {
+        $file = $request->file('logo');
+        $image_name = $file->getClientOriginalName();
+        $logoPath = public_path('image/logo');
+        if (!is_dir($logoPath)) {
+            mkdir($logoPath, 0755, true);
+        }
+        $target = $logoPath.DIRECTORY_SEPARATOR.$image_name;
+        if (file_exists($target)) { @unlink($target); }
+        $file->move($logoPath, $image_name);
+    }
 
-        //Generate max id
-        $institute_id = $get_max_institute_id->max_id + 1;
+    $institute = new Institute();
+    $institute->institute_id = $institute_id;
+    $institute->logo = $image_name;
+    $institute->institute_name = $request->institute_name;
+    $institute->address = $request->address;
+    $institute->register_number = $request->register_number;
+    $institute->telephone = $request->telephone;
+    $institute->email = $request->email;
+    $institute->website = $request->website;
+    $institute->save();
 
-        // Generate temporary password
-        $password = Str::password(8, true, true, true, false);
+    $password = Str::password(8, true, true, true, false);
+    DB::table('institute_login')->updateOrInsert(
+        ['institute_id' => $institute_id],
+        [
+            'institute_id' => $institute_id,
+            'institute_user_name' => $request->email,
+            'password' => Hash::make($password),
+            'pass' => $password,
+        ]
+    );
 
-        $institute = new Institute();
-        $image_name = $request->get('institute_name').'.'.$request->file('logo')->extension();
-        $request->file('logo')->move('../../mclk.aiopos.net/public/image/logo', $image_name);
-        $institute->logo = $image_name;
-        $institute->institute_name = $request->get('institute_name');
-        $institute->address = $request->get('address');
-        $institute->register_number = $request->get('register_number');
-        $institute->telephone = $request->get('telephone');
-        $institute->email = $request->get('email');
-        $institute->website = $request->get('website');
-        $current_date = Carbon::now('Asia/Colombo')->format('Y-m-d H:i');
-        $institute->save();
-
-        // Save login credential for a seperate table
-        DB::table('institute_login')
-        ->updateOrInsert(
-            [
-                'institute_id' => $institute_id
-            ],
-            [
-                'institute_id' => $institute_id,
-                'institute_user_name' => $request->get('email'),
-                'password' => Hash::make($password),
-                'pass' => $password
-            ]
-        );
-
-        // Send login credentails for institute via email
+    try {
         $details = [
             'title' => 'User credentails',
-            'body' => '<p style="font-size: 12px;font-family: arial, sans-serif;">Username: '.$request->get('email').'<br>Password: '.$password.'</p>'
+            'body' => '<p style="font-size: 12px;font-family: arial, sans-serif;">Username: '.$request->email.'<br>Password: '.$password.'</p>',
         ];
-
-        Mail::to($request->get('email'))->send(new SendMail($details));
-
-        return redirect()->route('login')->with('success', 'Account created successfully. We send login credentails for your email. Please check your inbox.');
+        Mail::to($request->email)->send(new SendMail($details));
+    } catch (\Throwable $e) {
+        // Log the error or handle it as needed
+        // For now, we'll just ignore email sending failures
     }
+
+    return redirect()->route('login')->with('success', 'Account created successfully. We send login credentails for your email. Please check your inbox.');
+}
+
+public function update(Request $request, string $institute_id)
+{
+    $institute = Institute::find($institute_id);
+    if (!$institute) {
+        return redirect()->back()->with('error', 'Institute not found.');
+    }
+
+    $request->validate([
+        'logo' => ['nullable', 'image', 'mimes:png,jpg,jpeg', 'max:2048'], 
+        'institute_name' => ['required', 'regex:/^[A-z . ]*$/'],
+        'address' => ['required'],
+        'telephone' => ['required', 'max:11'],
+        'website' => ['nullable', 'url:http,https'],
+    ]);
+
+    if ($request->hasFile('logo')) {
+        $file = $request->file('logo');
+        $image_name = $file->getClientOriginalName();
+
+        $logoPath = public_path('image/logo');
+        if (!is_dir($logoPath)) {
+            mkdir($logoPath, 0755, true);
+        }
+
+        // remove old if different
+        if (!empty($institute->logo) && $institute->logo !== $image_name) {
+            $old = $logoPath.DIRECTORY_SEPARATOR.$institute->logo;
+            if (file_exists($old)) { @unlink($old); }
+        }
+
+        $target = $logoPath.DIRECTORY_SEPARATOR.$image_name;
+        if (file_exists($target)) { @unlink($target); }
+        $file->move($logoPath, $image_name);
+
+        $institute->logo = $image_name;
+    }
+
+    $institute->institute_name = $request->institute_name;
+    $institute->address = $request->address;
+    $institute->telephone = $request->telephone;
+    $institute->website = $request->website;
+    $institute->save();
+
+    return redirect()->back()->with('success', 'Profile updated successfully.');
+}
 
     /**
      * Display the specified resource.
@@ -129,42 +170,6 @@ class InstituteController extends Controller
         return view('profile.edit', compact('institute', 'user'));
     }
 
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, string $institute_id)
-    {
-        $image_name = '';
-
-        $institute = Institute::find($institute_id);
-
-        if($request->hasFile('logo')){
-            $image_name = $request->get('institute_name').'.'.$request->file('logo')->extension();
-            $request->file('logo')->move('../../mclk.aiopos.net/public/image/logo', $image_name);
-        }
-
-        if($request->hasFile('logo')){
-            $institute->logo = $image_name;
-            $institute->institute_name = $request->get('institute_name');
-            $institute->address = $request->get('address');
-            $institute->telephone = $request->get('telephone');
-            $institute->website = $request->get('website');
-            $institute->save();
-
-            return redirect()->back()->with('success', 'Profile updated successfully.');
-
-        }else{
-
-            $institute->institute_name = $request->get('institute_name');
-            $institute->address = $request->get('address');
-            $institute->telephone = $request->get('telephone');
-            $institute->website = $request->get('website');
-            $institute->save();
-
-            return redirect()->back()->with('success', 'Profile updated successfully.');
-        }
-
-    }
 
     /**
      * Remove the specified resource from storage.
@@ -312,7 +317,7 @@ class InstituteController extends Controller
 
         //dd($course_list);
         $courses_array = $total_view = array();
-        
+
         foreach($course_list as $cl){
             $courses_array[] = $cl->title;
         }
@@ -372,7 +377,7 @@ class InstituteController extends Controller
     public function resetPassword(Request $request, int $account_id)
     {
         // Validate form details
-        $validate = $request->validate([
+        $request->validate([
             'email' => ['required', 'exists:institute_login,institute_user_name'],
             'old_password' => ['required'],
             'password' => ['required', Password::min(8), 'different:old_password'],
@@ -392,7 +397,7 @@ class InstituteController extends Controller
     public function forgotPassword(Request $request)
     {
         // Validate form data
-        $validate = $request->validate([
+        $request->validate([
             'email' => ['required', 'email:filter']
         ]);
 
@@ -434,7 +439,7 @@ class InstituteController extends Controller
         }
 
     }
-    
+
     /**
      * Fetch all institutes list
      */

@@ -32,7 +32,7 @@
                                 @foreach ($institute as $ins)
                                     <a href="{{ route('institute-courses', $ins->institute_id) }}" class="nav-link col-xs-12 col-sm-12 col-md-3 col-lg-3 text-warning" style="box-shadow:0 6px 22px rgba(0,0,0,.1);margin-top: 30px;">
                                        <div class="w-full p-3 d-flex justify-content-center align-items-center" style="height: 150px; width:250px;">
-                                            <img src="{{ asset("image/$ins->logo") }}" 
+                                            <img src="{{ asset("image/logo/$ins->logo") }}" 
                                                 alt="{{ $ins->institute_name }}" 
                                                 class="img-fluid" 
                                                 style="max-height: 100%; max-width: 100%;">
